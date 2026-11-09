@@ -1,6 +1,6 @@
 # Hola, soy Mike 👋
 
-### Analista de ciberseguridad en formación | SOC y Blue Team
+### Futuro analista de ciberseguridad en formación | SOC y Blue Team
 
 Estoy construyendo una base práctica en ciberseguridad, centrada en la monitorización de seguridad, la defensa de redes, el análisis de logs y la investigación de incidentes.
 
