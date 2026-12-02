@@ -1,46 +1,72 @@
 # Hola, soy Mike 👋
 
-### Futuro analista de ciberseguridad en formación | SOC y Blue Team
+**Blue Team con base ofensiva** · Aspirante a Analista SOC (nivel 1) / Analista junior de ciberseguridad
 
-Estoy construyendo una base práctica en ciberseguridad, centrada en la monitorización de seguridad, la defensa de redes, el análisis de logs y la investigación de incidentes.
+Construyo mi base práctica en ciberseguridad con laboratorios reproducibles: monitorización y detección, defensa de redes, análisis de logs y respuesta a incidentes. También sé atacar, porque para detectar bien hay que entender cómo piensa el atacante.
 
-## Sobre mí
+---
 
-- 🎯 Objetivo profesional: Analista SOC / Blue Team
-- ✅ Completado el Cisco Junior Cybersecurity Analyst Career Path
-- 🎓 Cursando el Bootcamp de Ciberseguridad de The Bridge desde el 28 de septiembre de 2026
-- 🧠 Reforzando mis conocimientos de redes, seguridad en Windows/Linux, Wireshark, Bash y Python
-- 🧪 Construyendo un Home SOC Lab documentado con Wazuh como proyecto paralelo al bootcamp
+## 👤 Sobre mí
 
-## Enfoque actual
+- 🎯 **Objetivo:** mi primer puesto como Analista SOC nivel 1 / analista junior de ciberseguridad en 2027
+- 🛡️ **Enfoque:** Blue Team, apoyado en una base de Red Team (pentest web, explotación y post-explotación en entornos controlados)
+- 🎓 **Formación:** Bootcamp de Ciberseguridad de The Bridge (sep–dic 2026)
+- ✅ **Completado:** Cisco Junior Cybersecurity Analyst Career Path
+- 🌍 **Idiomas:** Español (alto) · English (medio) · Français (nativo)
 
-- Gestión de ciberamenazas
-- Seguridad de redes y endpoints
+## 🔎 Enfoque actual
+
+- Monitorización y detección con un SIEM (Wazuh): reglas propias, correlación y FIM
 - Registros de eventos de Linux y Windows
+- Seguridad de redes y endpoints, y firewalls de host
 - Análisis de tráfico con Wireshark
-- Fundamentos de Python y Bash para automatizar tareas de seguridad
+- Python y Bash para automatizar tareas de seguridad
+- Pentest web en laboratorio: inyección SQL, inyección de comandos, LFI y XSS
 
-## Certificaciones y credenciales
+## 🧰 Herramientas con las que trabajo
 
-- [Cisco Junior Cybersecurity Analyst Career Path](https://www.credly.com/badges/9d719d94-a1b4-471f-9825-f27bfb9c78f5/public_url)
+| Área | Herramientas |
+|---|---|
+| 🛡️ Blue Team | Wazuh · auditd · Wireshark · iptables · Cowrie (honeypot) |
+| ⚔️ Red Team | Kali Linux · nmap · gobuster · sqlmap · Burp Suite · linPEAS |
+| 💻 Código y nube | Python · Bash · AWS (EC2, S3, IAM, SSM) |
 
-## Proyectos
+## 🧪 Proyectos
 
-| Proyecto | Área | Descripción |
-|---|---|---|
-| [**GetDinosaur**](https://github.com/TraceSpecterX/GetDinosaur) | Análisis forense de red | Reconstrucción con Wireshark de una intrusión a partir de un PCAP, hasta un panel que expone credenciales en texto plano. |
-| [**BreadCrumbs**](https://github.com/TraceSpecterX/BreadCrumbs) | OSINT | Análisis de metadatos EXIF con ExifTool para reconstruir dónde y cuándo se tomaron cinco fotografías. |
-| **Ebro Games · Home SOC Lab** *(en construcción)* | SOC · Blue Team | Proyecto final del bootcamp: laboratorio aislado con Wazuh, firewall propio en Python y reconstrucción de incidentes. Se publicará al terminarlo. |
+### [purple-soc-lab](https://github.com/TraceSpecterX/purple-soc-lab) · Purple Team · SOC
 
-Los retos proceden de *The Breach* (ThePwnLab), la plataforma de prácticas del Bootcamp de Ciberseguridad de The Bridge.
+Proyecto final del bootcamp. Home SOC Lab sobre una empresa ficticia de videojuegos (Ebro Games): detección con Wazuh, firewall de host propio en Python, honeypot en AWS y pentest documentado con matriz de detección.
 
-## Próximos proyectos
+## 🏅 Certificaciones y credenciales
 
-- `network-forensics-lab` — análisis de paquetes y casos de investigación
-- `mini-siem-python` — análisis de logs y generación básica de alertas
+- [Cisco Junior Cybersecurity Analyst Career Path](https://www.credly.com/earner/earned/badge/9d719d94-a1b4-471f-9825-f27bfb9c78f5)
+
+## 🚀 Siguientes pasos
+
+Mis próximos objetivos de certificación:
+
+- 🛡️ **Blue Team:** HTB CDSA · CompTIA CySA+
+- ⚔️ **Red Team:** HTB CPTS
+
+## 📫 Contacto
+
+- LinkedIn: [Michael Carcellé](https://www.linkedin.com/in/michael-carcell%C3%A9-844823347)
 
 > Este perfil documenta mi camino de aprendizaje a través de laboratorios reproducibles, análisis técnico honesto y mejora continua.
 
-## Contacto
+---
 
-- LinkedIn: [Michael Carcellé](https://www.linkedin.com/in/michael-carcell%C3%A9-844823347/)
+<details>
+<summary>🇬🇧 English summary</summary>
+
+**Blue Team with an offensive background** · Aspiring SOC Analyst (Tier 1) / Junior Cybersecurity Analyst.
+
+I build hands-on cybersecurity skills through reproducible labs: detection engineering with Wazuh, host firewalls, log analysis, honeypots and documented pentests. I'm completing The Bridge's Cybersecurity Bootcamp (Sep–Dec 2026) and holding the Cisco Junior Cybersecurity Analyst Career Path.
+
+**Featured project:** [purple-soc-lab](https://github.com/TraceSpecterX/purple-soc-lab) — a purple-team home SOC lab on a fictional game studio: custom Wazuh rules, a Python host firewall, an AWS honeypot and a pentest report with a detection matrix.
+
+**Next goals:** HTB CDSA, CompTIA CySA+ (Blue) · HTB CPTS (Red).
+
+Languages: Spanish (high), English (intermediate), French (native).
+
+</details>
