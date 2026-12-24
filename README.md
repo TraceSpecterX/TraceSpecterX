@@ -10,7 +10,6 @@ Construyo mi base práctica en ciberseguridad con laboratorios reproducibles: mo
 
 - 🎯 **Objetivo:** mi primer puesto como Analista SOC nivel 1 / analista junior de ciberseguridad en 2027
 - 🛡️ **Enfoque:** Blue Team, apoyado en una base de Red Team (pentest web, explotación y post-explotación en entornos controlados)
-- 🎓 **Formación:** Bootcamp de Ciberseguridad de The Bridge (sep–dic 2026)
 - ✅ **Completado:** Cisco Junior Cybersecurity Analyst Career Path
 - 🌍 **Idiomas:** Español (alto) · English (medio) · Français (nativo)
 
@@ -39,6 +38,7 @@ Proyecto final del bootcamp. Home SOC Lab sobre una empresa ficticia de videojue
 
 ## 🏅 Certificaciones y credenciales
 
+- [Bootcamp de Ciberseguridad · The Bridge (dic 2026)](https://www.linkedin.com/feed/update/urn:li:activity:7540008194551500800/) · verificable bajo petición
 - [Cisco Junior Cybersecurity Analyst Career Path](https://www.credly.com/earner/earned/badge/9d719d94-a1b4-471f-9825-f27bfb9c78f5)
 
 ## 🚀 Siguientes pasos
