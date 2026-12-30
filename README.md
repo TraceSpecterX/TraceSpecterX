@@ -34,7 +34,7 @@ Construyo mi base práctica en ciberseguridad con laboratorios reproducibles: mo
 
 ### [purple-soc-lab](https://github.com/TraceSpecterX/purple-soc-lab) · Purple Team · SOC
 
-Proyecto final del bootcamp. Home SOC Lab sobre una empresa ficticia de videojuegos (Ebro Games): detección con Wazuh, firewall de host propio en Python, honeypot en AWS y pentest documentado con matriz de detección.
+Proyecto personal. Home SOC Lab sobre una empresa ficticia de videojuegos (Ebro Games): detección con Wazuh, firewall de host propio en Python, honeypot en AWS y pentest documentado con matriz de detección.
 
 ## 🏅 Certificaciones y credenciales
 
