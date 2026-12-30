@@ -11,7 +11,7 @@ Construyo mi base práctica en ciberseguridad con laboratorios reproducibles: mo
 - 🎯 **Objetivo:** mi primer puesto como Analista SOC nivel 1 / analista junior de ciberseguridad en 2027
 - 🛡️ **Enfoque:** Blue Team, apoyado en una base de Red Team (pentest web, explotación y post-explotación en entornos controlados)
 - ✅ **Completado:** Cisco Junior Cybersecurity Analyst Career Path
-- 🌍 **Idiomas:** Español (alto) · English (medio) · Français (nativo)
+- 🌍 **Idiomas:** Español: nativo · Catalán: nativo · Français: nativo (4 años de experiencia laboral) · English: B1
 
 ## 🔎 Enfoque actual
 
@@ -36,6 +36,10 @@ Construyo mi base práctica en ciberseguridad con laboratorios reproducibles: mo
 
 Proyecto personal. Home SOC Lab sobre una empresa ficticia de videojuegos (Ebro Games): detección con Wazuh, firewall de host propio en Python, honeypot en AWS y pentest documentado con matriz de detección.
 
+### [Spearhead](https://github.com/TRIPULACIONES-02/hornet-app/tree/feat/proyecto-fullstack) · Ciberseguridad · Proyecto en equipo
+
+Proyecto final del bootcamp para la empresa Hornetsecurity: aplicación web de análisis y puntuación de leads, desarrollada junto a los equipos de Full Stack y Data Science. Mi parte, dentro del equipo de Ciberseguridad: directrices de seguridad, revisión de código y pentest web autorizado.
+
 ## 🏅 Certificaciones y credenciales
 
 - [Bootcamp de Ciberseguridad · The Bridge (dic 2026)](https://www.linkedin.com/feed/update/urn:li:activity:7540008194551500800/) · verificable bajo petición
@@ -45,6 +49,7 @@ Proyecto personal. Home SOC Lab sobre una empresa ficticia de videojuegos (Ebro 
 
 Mis próximos objetivos de certificación:
 
+- 🛡️ **Blue Team:** Cisco CCST Cybersecurity (en preparación)
 - 🛡️ **Blue Team:** HTB CDSA · CompTIA CySA+
 - ⚔️ **Red Team:** HTB CPTS
 
